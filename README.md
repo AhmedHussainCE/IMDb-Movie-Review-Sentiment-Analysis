@@ -3,7 +3,7 @@
 A Machine Learning project that classifies IMDb movie reviews into Positive and Negative sentiments using Natural Language Processing (NLP) and Naive Bayes algorithms.
 
 ## 📌 Project Overview
-This project analyzes movie reviews and predicts whether a review expresses a positive or negative opinion.
+This project analyzes movie reviews and predicts whether a review expresses a positive or negative opinion..
 
 ## 🎯 Objectives
 - Perform text preprocessing and cleaning.
